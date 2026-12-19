@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { DecisionReplay } from "@/components/portfolio/DecisionReplay";
+import { OperationsWorkbench } from "@/components/portfolio/OperationsWorkbench";
 
 export const metadata: Metadata = {
   title: "Portfolio",
@@ -32,6 +33,8 @@ export default function PortfolioPage() {
           Selected work in network deployment and automation.
         </p>
       </header>
+
+      <OperationsWorkbench />
 
       <DecisionReplay />
 
