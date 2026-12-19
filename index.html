@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nicholas Kyte — Network Engineer</title>
+<meta name="description" content="Nicholas Kyte — network engineer: AI datacenter deployment, peering and network automation. 25 years from outside plant to hyperscale datacenters.">
+<style>
+:root{--bg:#f7f8fb;--card:#fff;--ink:#14171c;--muted:#5a6270;--line:#e3e6ee;--accent:#2f5bea;--chip:#eef1f8}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1015;--card:#161a22;--ink:#e9ecf2;--muted:#a1a8b5;--line:#272d39;--accent:#7f9bff;--chip:#1f2430}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+nav{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+nav .in{max-width:980px;margin:0 auto;padding:10px 20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav b{margin-right:auto}nav a{color:var(--muted);font-size:14px}
+main{max-width:980px;margin:0 auto;padding:0 20px 60px}
+.hero{padding:56px 0 28px}
+.hero h1{font-size:40px;line-height:1.15;margin:0 0 8px}
+.hero .role{font-size:20px;color:var(--muted);margin:0 0 18px}
+.hero p{max-width:720px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-block;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:14px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+section{padding:26px 0;border-top:1px solid var(--line)}
+section h2{font-size:24px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{margin:0 0 6px;font-size:17px}
+.card .tag{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
+.card p{margin:6px 0 0;font-size:15px}
+.card ul{margin:8px 0 0 18px;padding:0;font-size:15px}
+.timeline .row{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.timeline .row:last-child{border-bottom:0}
+.timeline .when{color:var(--muted);font-size:14px}
+.timeline h3{margin:0;font-size:16px}.timeline p{margin:4px 0 0;font-size:15px}
+@media (max-width:640px){.timeline .row{grid-template-columns:1fr;gap:2px}.hero h1{font-size:32px}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:13px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media (max-width:720px){.two{grid-template-columns:1fr}}
+footer{max-width:980px;margin:0 auto;padding:20px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<nav><div class="in"><b>Nicholas Kyte</b><a href="#about">About</a><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<main>
+<div class="hero">
+  <h1>Nicholas Kyte</h1>
+  <p class="role">Network Engineer · AI Datacenter Deployment, Peering &amp; Network Automation</p>
+  <p>I've spent 25 years making networks work, from splicing fiber on poles and in manholes to turning up AI datacenter fabrics at hyperscale. Today I deploy and support datacenter and edge networks, and I build the automation, dashboards and AI-agent tools that let a large provisioning team move faster with fewer mistakes.</p>
+  <div class="cta"><a class="btn primary" href="#contact">Get in touch</a><a class="btn" href="#work">See selected work</a></div>
+</div>
+
+<section id="about">
+  <h2>About</h2>
+  <div class="two">
+    <div class="card"><div class="tag">Now</div><h3>Network Engineer at Meta (via Tenarai)</h3><p>Since 2022 I've worked in Meta's Edge &amp; Network Services organization: first turning up BGP peering and optical cross-connects at edge sites, and since 2025 deploying and supporting AI datacenter networks. I lead and coordinate a provisioning team that works around the clock across the US and India.</p></div>
+    <div class="card"><div class="tag">How I work</div><h3>Verify, automate, hand over cleanly</h3><p>I like turning manual, error-prone operations into repeatable workflows with a check at every step, writing them down so the next shift can pick them up, and using AI agents where they help: read-only by default, with a human approving anything that changes a system.</p></div>
+  </div>
+</section>
+
+<section id="work">
+  <h2>Selected work</h2>
+  <div class="grid">
+    <div class="card"><div class="tag">Internal tool · React, GraphQL</div><h3>Operations web app for a provisioning team</h3><p>Lead contributor to the team's day-to-day operations app: ticket log, work ownership, reporting, schedules and attendance in one place, replacing spreadsheets and chat threads.</p></div>
+    <div class="card"><div class="tag">Operations · Automation</div><h3>Clearing a stranded-ticket backlog safely</h3><p>Closed out a large backlog of stale repair tickets in one coordinated push, with automated physical-layer checks (link state, neighbor discovery, optics) gating every single closure.</p></div>
+    <div class="card"><div class="tag">Python · Parallel SSH</div><h3>From 47 minutes to 3</h3><p>Added 20-way parallel validation to a console-triage tool. A device check that took about 47 minutes one at a time now runs in about 3, and it showed most of an open backlog was already fixed, isolating the few real faults.</p></div>
+    <div class="card"><div class="tag">AI agents</div><h3>A read-only AI teammate and report drafting</h3><p>Proposed and built an AI teammate that answers "what is this device, where is it, what state is it in" for pre-production hardware, plus agents that draft daily and weekly reports. Designed to be safe: read-only by default, tested, and human-approved before anything changes.</p></div>
+    <div class="card"><div class="tag">Troubleshooting</div><h3>Ending a two-week reboot loop</h3><p>A fabric switch rebooted hundreds of times over two weeks. I ruled out power and bus red herrings, traced it to a kernel and image mismatch that pushed the routing daemon past its memory limit, and fixed it with a full reimage.</p></div>
+    <div class="card"><div class="tag">Training</div><h3>Onboarding that gets people productive sooner</h3><p>Wrote training decks, a chat-bot command manual, auditor-training material and onboarding checklists while the team more than doubled, helping new hires reach their first closed repair ticket in roughly half the time.</p></div>
+    <div class="card"><div class="tag">Security</div><h3>Keeping credentials out of scripts</h3><p>Reworked an inherited validation script so a fleet-wide password never touches environment variables or shell history, while still confirming device identity with least privilege.</p></div>
+    <div class="card"><div class="tag">Edge networking</div><h3>Peering and capacity at edge sites</h3><p>Turned up BGP peering with service providers, provisioned optical cross-connects in colocation facilities, and ran capacity-add projects end to end: BOMs, SOWs and vendor coordination.</p></div>
+    <div class="card"><div class="tag">Home lab</div><h3>Proxmox and containers at home</h3><p>A home lab running Proxmox with LXC containers, where I try out routing, automation and monitoring ideas before using them at work.</p></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="card timeline">
+    <div class="row"><div class="when">2025 – present</div><div><h3>Network Engineer, Datacenter Deployment · Tenarai @ Meta</h3><p>Deploy, validate and support AI datacenter networks; lead and coordinate a 24x7 provisioning team; build automation and AI-agent tools.</p></div></div>
+    <div class="row"><div class="when">2022 – 2025</div><div><h3>Network Engineer, Peering · Tenarai @ Meta</h3><p>BGP peering turn-ups, optical cross-connects and edge capacity projects; rolled out peering automation workflows.</p></div></div>
+    <div class="row"><div class="when">2018 – 2022</div><div><h3>Inside Sales Engineer &amp; Junior Network Administrator · CFM-SF</h3><p>Industrial instrumentation bids and support; ran IT and networking for a small office, including a cloud VoIP migration.</p></div></div>
+    <div class="row"><div class="when">2017 – 2018</div><div><h3>Field Service Engineer · RKI Instruments</h3><p>Repaired, tested and calibrated analog and digital controls for laboratory clients.</p></div></div>
+    <div class="row"><div class="when">2013 – 2017</div><div><h3>Premises &amp; Splicing Technician · AT&amp;T</h3><p>Wi-Fi, LAN/WAN, VoIP and fiber service in the field; spliced and tested copper and fiber, aerial and underground.</p></div></div>
+    <div class="row"><div class="when">2004 – 2013</div><div><h3>Broadband Technician IV · Astound Broadband</h3><p>On-site repair of data, video, phone and security systems; trained co-workers on RF troubleshooting.</p></div></div>
+    <div class="row"><div class="when">2000 – 2004</div><div><h3>System &amp; Data Transport Technician · RCN</h3><p>Kept a 19-town cable plant running 24x7 and maintained the CMTS gear behind it.</p></div></div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills, certifications &amp; education</h2>
+  <div class="two">
+    <div class="card"><div class="tag">Skills</div><div class="chips">
+      <span class="chip">BGP</span><span class="chip">OSPF</span><span class="chip">ECMP</span><span class="chip">IPv4/IPv6</span><span class="chip">Arista EOS</span><span class="chip">FBOSS</span><span class="chip">Juniper</span><span class="chip">Cisco</span><span class="chip">RoCE fabrics</span><span class="chip">Fiber &amp; splicing</span><span class="chip">MTP/MPO</span><span class="chip">XGS-PON</span><span class="chip">Python</span><span class="chip">Bash</span><span class="chip">SQL</span><span class="chip">React · GraphQL</span><span class="chip">ZTP</span><span class="chip">AI agents</span><span class="chip">Proxmox · LXC</span><span class="chip">Technical writing</span>
+    </div></div>
+    <div class="card"><div class="tag">Certifications &amp; education</div><ul>
+      <li>CompTIA Security+ (2026)</li>
+      <li>Cisco CCNA (2025)</li>
+      <li>Next: CCNP Enterprise (2027)</li>
+      <li>B.A. in Music, minor in Physics — Wesleyan University (1999)</li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card"><p>Based in the San Francisco Bay Area. The best way to reach me is email: <a href="mailto:nicholaskyte@proton.me">nicholaskyte@proton.me</a>.</p></div>
+</section>
+</main>
+<footer>© 2026 Nicholas Kyte · Views and work described here are my own and summarized without confidential details.</footer>
+</body>
+</html>
