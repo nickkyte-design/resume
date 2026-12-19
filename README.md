@@ -30,7 +30,7 @@ src/
 ├── app/                    # Next.js App Router pages
 │   ├── layout.tsx          # Root layout (nav, footer, theme)
 │   ├── page.tsx            # Resume / home page
-│   ├── portfolio/          # Coming soon
+│   ├── portfolio/          # Selected work and case studies
 │   └── github/             # Coming soon
 ├── components/
 │   ├── layout/             # Navbar, Footer, ThemeToggle
@@ -135,4 +135,4 @@ Run the Docker container (or `npm start`) on your home PC, then point a Cloudfla
 ## Roadmap
 
 - [ ] GitHub repo library (GitHub API)
-- [ ] Portfolio showcase
+- [ ] More portfolio case studies
