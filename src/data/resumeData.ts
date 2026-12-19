@@ -1,63 +1,61 @@
 import type { ResumeData } from "@/types/resume";
 
-/**
- * Central source of truth for resume content.
- * Sourced from Nicholas Kyte's resume PDF — update here only.
- */
+/** Public-facing resume content for the website. */
 export const resumeData: ResumeData = {
   name: "Nicholas Kyte",
-  title: "Senior Network Engineer",
+  title: "Network Engineer | Datacenter Deployment, Peering & Automation",
   greeting: "Hello, I'm",
   summary:
-    '"Bias for Action" Network Engineer with nearly two decades of infrastructure experience, specializing in automating and scaling large-scale IP networks and AI superclusters within hyper-scale data centers. Proven track record of implementing CI/CD and DevOps automations that eliminate hundreds of manual engineering hours. Automation is how we accelerate, but productive XFN team meetings are how we maintain velocity.',
+    "Network engineer with experience across broadband, telecom, enterprise IT, and hyperscale datacenters. At Tenarai, I support Meta's AI datacenter networks and previously provisioned edge peering. I build tools and training that make network deployments easier to verify and hand off.",
   cvFilename: "nicholas-kyte-network-engineer.pdf",
   contact: {
     email: "nicholaskyte@proton.me",
-    phone: "(925) 708-2585",
-    showPhoneOnSite: false,
     linkedin: "https://www.linkedin.com/in/nicholaskyte",
     github: "https://github.com/nickkyte-design",
-    location: "Martinez, CA",
+    location: "San Francisco Bay Area",
   },
   experience: [
     {
       id: "exp-meta-dc",
-      title: "Network Engineer, DC Deployment",
-      company: "Meta (Tenarai)",
-      startDate: "08/2025",
+      title: "Network Engineer, Datacenter Deployment",
+      company: "Tenarai (contractor at Meta)",
+      startDate: "07/2025",
       endDate: "Present",
       summary:
-        "Driving the deployment, testing, and migration of the production networks that power Meta's global applications and massive GenAI superclusters. The execution arm of the Edge and Network Services Team.",
+        "Provision and validate devices, circuits, and racks for AI datacenter networks, including RoCE fabrics, from pre-production through handoff.",
       highlights: [
-        "Writing and executing training programs for the ENS-DC-DS team which halved onboarding time for new hires from 4 months to 2.",
-        "Composed and managed a centralized network infrastructure knowledge base for a 24x7x365 deployment team, standardizing engineering workflows and drastically reducing project delivery errors.",
-        "Designed and coded Python dashboards and operational workflows that expanded Zero Touch Provisioning (ZTP) automation for hyperscale AI network devices, significantly accelerating deployment dates and reducing communication delays.",
-        "Manage a 14-member engineering team responsible for the end-to-end provisioning, rack turn-ups, and circuit audits of hyperscale AI NSF fabrics.",
+        "Lead and coordinate provisioning work across shifts with field technicians, vendors, and partner teams.",
+        "Helped clear a repair backlog by using physical-layer checks to distinguish stale tickets from faults that needed field work.",
+        "Parallelized an existing console validation workflow and improved its retry handling so engineers could verify more devices in less time.",
+        "Built deployment dashboards and Python workflows for zero-touch provisioning. Contributed to an operations web app for tracking work and reporting progress.",
+        "Built a read-only AI tool for equipment lookups and automated operational report drafts for human review.",
+        "Traced a recurring fabric switch reboot to a software compatibility issue and restored the switch to service.",
+        "Wrote onboarding guides, troubleshooting procedures, and network monitoring training to help new engineers take on repair work sooner.",
       ],
     },
     {
       id: "exp-meta-peering",
       title: "Network Engineer, Peering — Circuit Provisioning",
-      company: "Meta (Tenarai)",
+      company: "Tenarai (contractor at Meta)",
       startDate: "10/2022",
       endDate: "07/2025",
-      summary: "End-to-end turn-up of BGP peering links to service providers.",
+      summary: "Turned up and validated BGP peering links with service providers.",
       highlights: [
-        "Pilot Provisioner on TPR optical devices for GenAI and Oracle Cloud Infrastructure, ensuring timely delivery of high-priority circuits/cross-connects with P0 service providers.",
-        "Led capacity-add projects from start to finish at Meta's Edge POPs. Skills in colocation, BOMs, SOWs, and RFEs.",
-        "CIP rollouts of automation workflows such as peering_activate_interface and peering_bgp_peer_removal, significantly reducing manual CLI work and saving 8–10 hours per week of engineer time on peering circuit provisioning.",
+        "Provisioned optical transport cross-connects for edge and cloud connectivity.",
+        "Led edge capacity expansion projects, coordinating colocation work, bills of materials, and statements of work.",
+        "Rolled out automation for interface activation and BGP peer removal, reducing manual configuration work.",
       ],
     },
     {
       id: "exp-cfm",
-      title: "Inside Sales Engineer",
+      title: "Inside Sales Engineer & Junior Network Administrator",
       company: "CFM-SF",
       startDate: "03/2018",
       endDate: "10/2022",
-      summary: "Technical analysis and proposal of industrial automation systems.",
       highlights: [
-        "Engineered, wrote, and presented multi-line industrial and municipal project bids for competitive instrumentation projects.",
-        "Led client engagements to identify engineering solutions, resulting in a 20% increase in project bids within 12 months through increasingly technical presentations.",
+        "Developed and presented industrial and municipal instrumentation proposals. Supported PLC, HMI, and SCADA systems for customers.",
+        "Administered the office network, including Active Directory, virtualization, firewalls, VPNs, backups, and disaster recovery drills.",
+        "Migrated the office to cloud VoIP and configured firewall rules and quality of service for voice traffic.",
       ],
     },
     {
@@ -66,10 +64,8 @@ export const resumeData: ResumeData = {
       company: "RKI Instruments",
       startDate: "08/2017",
       endDate: "03/2018",
-      summary:
-        "Troubleshot, repaired, tested, and calibrated analog and digital controls.",
       highlights: [
-        "Interacted with clients' engineering, scientific, and technical personnel from laboratory organizations and industries to recommend equipment, regulatory, and upgrade opportunities ensuring systems meet compliance requirements.",
+        "Troubleshot, repaired, tested, and calibrated analog and digital controls. Advised laboratory clients on equipment and upgrades.",
       ],
     },
     {
@@ -79,7 +75,7 @@ export const resumeData: ResumeData = {
       startDate: "05/2013",
       endDate: "08/2017",
       highlights: [
-        "Hands-on infrastructure troubleshoot and implementation of Wi-Fi access points, routers, LANs, WANs, VoIP, firewalls, access lists, cabling, and XGS-GPON.",
+        "Installed and troubleshot Wi-Fi, routers, LAN/WAN, VoIP, and fiber and DSL access services.",
       ],
     },
     {
@@ -89,8 +85,7 @@ export const resumeData: ResumeData = {
       startDate: "05/2013",
       endDate: "08/2017",
       highlights: [
-        "Reviewed, analyzed, and updated complex metro regional fiber optic schematic drawings.",
-        "Sized, placed, identified, spliced, and tested copper and fiber optic cables.",
+        "Updated metro fiber schematics and sized, placed, spliced, and tested copper and fiber cable.",
       ],
     },
     {
@@ -100,8 +95,8 @@ export const resumeData: ResumeData = {
       startDate: "08/2004",
       endDate: "05/2013",
       highlights: [
-        "Performed on-site analysis and repair of data, video, telephony, and security systems.",
-        "Trained co-workers on RF digital signal meters and advanced troubleshooting techniques.",
+        "Repaired data, video, telephony, and security systems on site.",
+        "Trained coworkers to use RF signal meters to diagnose and isolate service faults.",
       ],
     },
     {
@@ -111,8 +106,7 @@ export const resumeData: ResumeData = {
       startDate: "09/2000",
       endDate: "08/2004",
       highlights: [
-        "Maintained and repaired RCN's 19-town outside-plant footprint 24x7; troubleshot signal delivery problems headend to plant.",
-        "Read design and as-built blueprints of company infrastructure and submitted changes.",
+        "Maintained outside plant, traced signal delivery faults from the headend to the field, and updated as-built drawings.",
       ],
     },
     {
@@ -122,59 +116,81 @@ export const resumeData: ResumeData = {
       startDate: "09/2000",
       endDate: "08/2004",
       highlights: [
-        "Installed, maintained, and repaired Cable Modem Termination Systems for RCN Metro-Boston.",
-        "Coordinated with headend, outside plant techs, and end users to establish problem areas and methods to correct signal issues and bandwidth upgrades.",
+        "Installed, maintained, and repaired cable modem termination systems in the greater Boston area.",
       ],
     },
   ],
   skills: [
     {
       id: "infrastructure",
-      name: "Infrastructure & Routing",
+      name: "Routing & Switching",
       skills: [
-        "Arista",
-        "BGP",
+        "Arista EOS",
         "Cisco",
-        "DHCP",
-        "DNS",
-        "EtherChannel",
-        "FBOSS",
-        "Firewalls",
-        "IPv4/IPv6",
-        "Juniper",
-        "Layers 1/2/3",
-        "OCP",
-        "Routing",
+        "Juniper Junos",
+        "BGP",
+        "OSPF",
+        "ECMP",
+        "LLDP",
+        "LACP/EtherChannel",
         "STP",
-        "Switching",
-        "TCP/IP",
-        "VMware Environments",
-        "VPNs",
+        "IPv4/IPv6",
+        "DHCP/DNS",
+        "Firewalls & VPNs",
       ],
     },
     {
       id: "ai-networking",
-      name: "AI & High-Performance Networking",
-      skills: ["Fabric Architecture", "Gaudi", "RDMA", "RoCE"],
+      name: "Datacenter Networking & Physical Layer",
+      skills: [
+        "RoCE/RDMA",
+        "Fabric Deployment",
+        "Circuit Audits",
+        "Optical Transport",
+        "Fiber Splicing",
+        "QSFP Optics",
+        "Serial Console",
+      ],
     },
     {
       id: "automation",
-      name: "Automation & Systems",
-      skills: ["Bash", "CI/CD", "DevOps", "Python", "Unix", "ZTP"],
+      name: "Automation & Data",
+      skills: [
+        "Python",
+        "Bash",
+        "SQL",
+        "CI/CD",
+        "Zero-Touch Provisioning",
+        "React",
+        "GraphQL",
+        "AI Workflow Automation",
+      ],
+    },
+    {
+      id: "systems",
+      name: "Systems",
+      skills: ["Linux", "VMware ESXi", "Proxmox/LXC", "Windows Server", "Active Directory"],
     },
     {
       id: "procedures",
-      name: "Procedures & Tools",
+      name: "Deployment & Enablement",
       skills: [
-        "BOM",
-        "PeeringDB",
-        "Project Management",
-        "SOW",
+        "Project Coordination",
+        "Bills of Materials",
+        "Statements of Work",
         "Technical Documentation",
+        "Technical Training",
       ],
     },
   ],
   certifications: [
+    {
+      id: "cert-security-plus",
+      name: "Security+",
+      issuer: "CompTIA",
+      date: "12/2026",
+      status: "active",
+    },
     {
       id: "cert-ccna",
       name: "CCNA",
@@ -184,13 +200,5 @@ export const resumeData: ResumeData = {
       status: "active",
     },
   ],
-  projects: [
-    {
-      id: "proj-ccnp-sp",
-      name: "CCNP Service Provider",
-      startDate: "01/2026",
-      endDate: "Present",
-      description: "In progress — advancing service provider networking expertise.",
-    },
-  ],
+  projects: [],
 };
