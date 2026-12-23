@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { DecisionReplay } from "@/components/portfolio/DecisionReplay";
+import { NetworkWorkHighlights } from "@/components/portfolio/NetworkWorkHighlights";
 import { OperationsWorkbench } from "@/components/portfolio/OperationsWorkbench";
 
 export const metadata: Metadata = {
@@ -61,6 +62,8 @@ export default function PortfolioPage() {
           ))}
         </div>
       </article>
+
+      <NetworkWorkHighlights />
     </div>
   );
 }
